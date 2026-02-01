@@ -1,29 +1,14 @@
 {
   "name": "Gudy Finances",
-  "version": "1.0.0",
   "slug": "gudy_finances",
-  "description": "Sistema de controle financeiro pessoal (PHP + PostgreSQL)",
+  "version": "1.0.0",
+  "description": "Sistema de controle financeiro pessoal",
   "startup": "services",
   "boot": "auto",
   "ingress": true,
   "panel_icon": "mdi:finance",
-  "panel_title": "Gudy Finances",
-  "arch": ["amd64", "armv7", "armhf", "aarch64"],
+  "arch": ["amd64", "aarch64", "armv7", "armhf"],
   "ports": {
     "8080/tcp": null
-  },
-  "options": {
-    "db_host": "homeassistant",
-    "db_port": 5432,
-    "db_name": "gudy_finances",
-    "db_user": "postgres",
-    "db_password": "postgres"
-  },
-  "schema": {
-    "db_host": "str",
-    "db_port": "int",
-    "db_name": "str",
-    "db_user": "str",
-    "db_password": "password"
   }
 }
